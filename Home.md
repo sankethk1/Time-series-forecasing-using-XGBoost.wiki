@@ -1,0 +1,2 @@
+Welcome to the Time-series-forecasing-using-XGBoost wiki!
+Performed Time Series Forecasting of Titan stock using data of last 8 years avaliable from Yahoo and Engineered various features and used one-hot coding for categorical features and implemented XGBoost algorithm for prediction of price for horizon of next 21 days using last 10 days price. Performed tuning of hyperparameter like n–estimators, max–depth, etc. and estimated optimal value using learning curves and bias-variance analysis and try to improved MAPE score up to 1.27
